@@ -3,12 +3,12 @@
 Loads Bruker NMR data files into Matlab.
 
 StudyDirectory 
-    -> 1
-        -> pdata
-            -> 1
-                -> 1r (actual data)
-    -> ...
-    -> n
+    * -> 1
+        * -> pdata
+            * -> 1
+                * -> 1r (actual data)
+    * -> ...
+    * -> n
 
 Graphical representation? (add image of file paths)
 
