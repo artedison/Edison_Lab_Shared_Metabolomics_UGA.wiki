@@ -1,6 +1,6 @@
 [Setup1D()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/base_functions/Setup1D.m)
 
-Takes a 'spectra' structure obtained from loadallft, [Load1D](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Load1D), or loadStudyFTdata and produces a spectral matrix (X), a ppm vector (ppm), and a cell array of strings for titles (Xtitle).
+Takes a 'spectra' structure obtained from [loadallft](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/loadallft()), [Load1D](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Load1D), or loadStudyFTdata and produces a spectral matrix (X), a ppm vector (ppm), and a cell array of strings for titles (Xtitle).
 
 Graphical representation?
 
