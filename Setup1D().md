@@ -7,6 +7,8 @@ Graphical representation?
 Known bugs:
 
 Typical next steps:
+Referencing (ref_spectra())
+Plot spectra (plotting functions)
 
-Tags:
+Tags: processing
 
