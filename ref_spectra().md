@@ -1,13 +1,13 @@
 [ref_spectra()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/ref_spectra.m)
 
-This function provides options for referencing NMR spectra (e.g. to DSS or another chemical shift standard peak). Required spectra structure data.
+This function provides options for referencing NMR spectra (e.g. to DSS or another chemical shift standard peak). Required 'spectra' structure data.
 
 Graphical representation?
 
 Known bugs:
-Not Known
+none known
 
 Typical next steps:
-re-processing the data (Setup1D)
+re-running ([Setup1D()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Setup1D()))
 
 Tags: processing
