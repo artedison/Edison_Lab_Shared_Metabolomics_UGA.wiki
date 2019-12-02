@@ -10,6 +10,6 @@ Known bugs:
 Pre-9NOV2018 bugs not included as these were addressed.
 
 Typical next steps:
-Setup1D()
+[Setup1D()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Setup1D())
 
-Tags: import matlab bruker 
+Tags: [import](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Importing-Data) matlab bruker 
