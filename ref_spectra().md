@@ -10,4 +10,4 @@ none known
 Typical next steps:
 re-running ([Setup1D()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Setup1D()))
 
-Tags: processing
+Tags: [1D Processing](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/1D-Processing)
