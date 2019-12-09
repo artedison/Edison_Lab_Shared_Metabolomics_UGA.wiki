@@ -5,7 +5,7 @@ Remove the empty/noisy regions on the ends of NMR spectra (typically < -0.5 ppm 
 Known bugs:
 
 Typical Next Steps:
-remove_region()
+[remove_region()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/remove_region())
 Plotting
 
 Tags: [1D Processing](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/1D-Processing)
