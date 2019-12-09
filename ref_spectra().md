@@ -2,7 +2,8 @@
 
 This function provides options for referencing NMR spectra (e.g. to DSS or another chemical shift standard peak). Required 'spectra' structure data. 
 
-NOTE: since a consensus ppm vector must be chosen and very small differences in digitization occur, ppm vector values will be ever-so-slightly altered for some spectra. We have not found this to be particularly problematic in our analyses. 
+NOTE: since a consensus ppm vector must be chosen and tiny differences in digitization occur, ppm vector values before and after referencing will not match exactly for some spectra. We have not found this to be problematic in our analyses. 
+
 Graphical representation?
 
 Known bugs:
