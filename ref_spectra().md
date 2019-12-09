@@ -1,7 +1,6 @@
 [ref_spectra()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/ref_spectra.m)
 
-This function provides options for referencing NMR spectra (e.g. to DSS or another chemical shift standard peak). Required 'spectra' structure data.
-
+This function provides options for referencing NMR spectra (e.g. to DSS or another chemical shift standard peak). Required 'spectra' structure data. NOTE: since a consensus ppm vector must be chosen and very small differences in digitization occur, ppm vector values will be ever-so-slightly altered for some spectra. We have not found this to be particularly problematic in our analyses. 
 Graphical representation?
 
 Known bugs:
