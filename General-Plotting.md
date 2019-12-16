@@ -1,4 +1,4 @@
-Several different types of plots can be generated in our workflows, including:
+Data visualization is a critical component of high-resolution NMR data analysis. Several different types of plots are generated in our workflows. This list (in progress) lists these in one location for convenience.
 
 [Plotting 1D Spectra](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Plotting-1D)
 
