@@ -13,4 +13,4 @@ Univariate Statistics
 Feature Extraction
 Compound Identification
 
-Tags: plotting  group separation  
+Tags: [Plotting 1D](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Plotting-1D)  group separation  
