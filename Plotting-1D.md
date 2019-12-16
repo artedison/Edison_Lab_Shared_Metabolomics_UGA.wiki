@@ -1,10 +1,10 @@
 The toolbox provides several options for plotting 1D NMR spectra. 
 
 The most common way to plot is to use Matlab's plotr function, which reverses the x-axis (common for NMR spectra):
-    figure, plotr(ppmVector, spectralMatrix)
+    [plotr()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/base_functions/plotr.m)
 
 For plotting groups of spectra together by color:
-    plot_spec()
+    [plot_spec()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/plot_spec())
 
 To put several plots together in the same figure:
-    MultiplePlot()
+    [MultiplePlot()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/MultiplePlot())
