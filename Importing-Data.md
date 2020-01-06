@@ -5,6 +5,7 @@ For data processed in TopSpin:
 
 For data processed in NMRPipe:
 [loadallft()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/loadallft())
+[pipe2matlab()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/pipe2matlab())
 
 loadStudyFTdata()
 
