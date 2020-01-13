@@ -6,7 +6,7 @@ Graphical representation?
 
 Known bugs:
 
-Typical next steps: showBaseline() 
+Typical next steps: [showBaseline()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/showBaseline())
 
 Tags: [1D Processing()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/1D-Processing)
 
