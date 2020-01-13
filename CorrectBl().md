@@ -1,6 +1,6 @@
 [CorrectBl()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/CorrectBl.m)
 
-Calculate and correct baseline for spectra. Typically used back-and-forth with [showBaseline()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/showBaseline()) to determine optimal parameters. 
+Correct spectra using baseline calculated using [Baseline()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Baseline()).
 
 Graphical representation?
 
