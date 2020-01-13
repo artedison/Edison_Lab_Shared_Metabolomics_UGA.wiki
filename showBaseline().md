@@ -4,9 +4,9 @@ Overlays the calculated baseline from [CorrectBlAuto()](https://github.com/arted
 
 Graphical representation?
 
-Known bugs:
+Known bugs: none known
 
-Typical next steps:[CorrectBlAuto()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/CorrectBlAuto())
+Typical next steps: [CorrectBlAuto()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/CorrectBlAuto())
 
 Tags: [1D Processing](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/1D-Processing)
 
