@@ -1,6 +1,7 @@
 [CorrectBlAuto()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/CorrectBlAuto.m)
 
-Applies a baseline correction to spectra. Use with [showBaseline()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/showBaseline())
+Applies a baseline correction to spectra (baseline calculated using [Baseline()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Baseline())).
+
 
 Graphical representation?
 
