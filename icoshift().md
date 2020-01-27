@@ -1,14 +1,15 @@
+[icoshift()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/icoshift())
 
-icoshift()
-
-This function does stuff. This is a brief description of what it does. Non-technical.
+interval Correlation Optimized shifting
+Splits a spectral database into "inter" intervals and coshift each vector left-right to get the maximum correlation toward a reference or toward an average spectrum in that interval. Missing parts on the edges after shifting are filled with "closest" value or with "NaNs".
 
 Graphical representation?
 
 Known bugs:
+Not known.
 
 Typical next steps:
 
-Tags:
+Tags: alignment [star_align1D()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/star_align1D())
 
 References:
