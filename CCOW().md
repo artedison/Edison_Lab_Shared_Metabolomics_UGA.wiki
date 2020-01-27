@@ -9,6 +9,6 @@ Not known.
 
 Typical next steps:
 
-Tags: alignment 
+Tags: alignment  [star_align1D()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/star_align1D())
 
 References:
