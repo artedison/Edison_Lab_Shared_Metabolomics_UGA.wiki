@@ -1,14 +1,15 @@
 
-RAFFT()
+[RAFFT()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/c526ecf466d1d111b1240947a88dcd3ab9a71f1e/metabolomics_toolbox/code/base_functions/RAFFT.m)
 
-This function does stuff. This is a brief description of what it does. Non-technical.
+Spectrum alignment of spectral data to a reference using Fast Fourier Transform correlation theorem by recursive alignment.
 
 Graphical representation?
 
 Known bugs:
+Not known.
 
 Typical next steps:
 
-Tags:
+Tags: alignment FFT sat
 
 References:
