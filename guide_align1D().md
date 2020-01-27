@@ -1,0 +1,16 @@
+
+guide_align1D()
+  
+Calculates guided alignment using hierarchical clustering and an alignment method of your choice - default is PAFFT
+
+Graphical representation?
+
+Known bugs:
+21JAN2019: FT had a problem with it: Error in SegLength=round(SegLength_range(spectra_distance)). 21JAN2019: MJ also had problems before that with guide_align1D().
+
+
+Typical next steps:
+
+Tags: alignment [star_align1D()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/star_align1D())
+
+References:
