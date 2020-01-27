@@ -8,6 +8,6 @@ Typical next steps: Utilize the index to do something with that spectrum (e.g. r
 
 Known bugs: 
 
-Tags: UI, plotting, 
+Tags: [UI](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/UI-Stuff), [Plotting 1D](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Plotting-1D)
 
 References: 
