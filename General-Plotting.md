@@ -2,7 +2,7 @@ Data visualization is a critical component of high-resolution NMR data analysis.
 
 [Plotting 1D Spectra](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Plotting-1D)
 
-Plotting 2D Spectral Data
+[Plotting 2D Spectra](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/2D-Processing)
 
 Chemical shift referencing
 
