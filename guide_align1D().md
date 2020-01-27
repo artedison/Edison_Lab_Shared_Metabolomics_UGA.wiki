@@ -1,5 +1,5 @@
 
-guide_align1D()
+[guide_align1D()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/guide_align1D())
   
 Calculates guided alignment using hierarchical clustering and an alignment method of your choice - default is PAFFT
 
