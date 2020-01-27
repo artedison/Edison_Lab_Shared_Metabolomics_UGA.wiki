@@ -1,3 +1,0 @@
-More to come...
-
-[General Plotting](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/General-Plotting)
