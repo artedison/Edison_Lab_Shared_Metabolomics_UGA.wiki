@@ -1,4 +1,4 @@
-[CCOW()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/CCOW())
+[CCOW()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/c526ecf466d1d111b1240947a88dcd3ab9a71f1e/metabolomics_toolbox/code/base_functions/CCOW.m)
 
 Constrained Correlation Optimized Warping for aligning 1D-NMR spectra of complex biological\chemical mixtures.
 28APR2017: MC added some parallel processing functionality to this which can be used on the lab iMacs (up to 4 cores) or on the cluster (up to 48).
