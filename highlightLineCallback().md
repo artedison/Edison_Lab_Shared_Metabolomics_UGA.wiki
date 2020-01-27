@@ -6,7 +6,7 @@ Graphical representation?
 
 Known bugs:
 
-Typical next steps: see [highlightLine()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/highlightLine())
+Typical next steps: used, but rarely called explicitly
 
 Tags: [UI](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/UI-Stuff), [Plotting 1D](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Plotting-1D), [highlightLine()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/highlightLine())
 
