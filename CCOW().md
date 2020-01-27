@@ -1,13 +1,14 @@
-CCOW() 
+[CCOW()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/CCOW())
 
-This function does stuff. This is a brief description of what it does. Non-technical.
+Constrained Correlation Optimized Warping for aligning 1D-NMR spectra of complex biological\chemical mixtures.
 
 Graphical representation?
 
 Known bugs:
+Not known.
 
 Typical next steps:
 
-Tags:
+Tags: alignment 
 
 References:
