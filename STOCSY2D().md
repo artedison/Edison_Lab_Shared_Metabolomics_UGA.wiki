@@ -10,4 +10,4 @@ Typical next steps:
 
 Tags: [Compound-ID](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Compound-ID)
 
-References:
+References: [Statistical Total Correlation Spectroscopy:  An Exploratory Approach for Latent Biomarker Identification from Metabolic 1H NMR Data Sets](https://pubs.acs.org/doi/10.1021/ac048630x)
