@@ -8,6 +8,6 @@ Known bugs:
 
 Typical next steps:
 
-Tags: [whichLine()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/whichLine())
+Tags: [whichLine()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/whichLine()), [UI-stuff](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/UI-Stuff)
 
 References:
