@@ -9,6 +9,7 @@ Requires a structure array containing fields: real, ppm1, ppm2, Titles
 There are optional arguments (see header in ref_spectra2D.m)
 
 Written by Chaevien Clendinen
+
 University of Florida, February 2015
 
 
