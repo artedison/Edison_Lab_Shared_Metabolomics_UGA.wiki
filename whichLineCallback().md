@@ -5,6 +5,7 @@ Display the position of the data cursor.
 Graphical representation?
 
 Known bugs:
+Not known.
 
 Typical next steps:
 
