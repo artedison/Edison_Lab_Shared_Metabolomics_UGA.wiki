@@ -2,10 +2,12 @@
 
 Plots correlation/covariance projection of 2D NMR spectra using a vector of loadings from PCA, PLS, or a correlation vector from univariate regression.  
 
-Known bugs: none
+Graphical representation?
+
+Known bugs: None
 
 Typical next steps:
 
-Tags:
+Tags: PCA, PLS, [Plotting 2D](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Plotting-2D)
 
 References:
