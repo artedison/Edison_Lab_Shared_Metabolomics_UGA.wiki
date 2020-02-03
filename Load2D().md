@@ -6,9 +6,8 @@ Graphical representation?
 
 Known bugs:
 
-Typical next steps:[ref_spectra2D()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/ref_spectra2D())
-
-Tags:[2D processing](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/2D-Processing)
+Typical next steps: vis2D, Setup2D
+Tags: [2D processing](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/2D-Processing)
 
 References:
 
