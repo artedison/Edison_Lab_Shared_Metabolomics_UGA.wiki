@@ -8,6 +8,6 @@ Known bugs:
 
 Typical next steps: segment2D_2_TopSpin_bounds(), fine-tuning in TopSpin, drawing/fine-tuning in rNMR
 
-Tags: Manual Bucketing, Feature Selection/Extraction, 2D
+Tags: Manual Bucketing, [Feature Selection/Extraction](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Feature-Selection-Extraction), 2D
 
 References:
