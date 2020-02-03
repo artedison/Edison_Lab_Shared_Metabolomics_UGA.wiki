@@ -21,6 +21,8 @@ Broad Categories:
 
 * [Group-Separation](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Group-Separation)
 
+* [Univariate-Statistics](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Univariate-Statistics)
+
 * [Compound-ID](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Compound-ID)
 
 * [General-Plotting](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/General-Plotting)
@@ -30,5 +32,3 @@ Broad Categories:
 * [Plotting-2D](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Plotting-2D)
 
 * [UI-Stuff](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/UI-Stuff)
-
-* [Univariate-Statistics](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Univariate-Statistics)
