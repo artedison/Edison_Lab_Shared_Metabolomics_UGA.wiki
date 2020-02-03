@@ -1,0 +1,13 @@
+[segment2D()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/c526ecf466d1d111b1240947a88dcd3ab9a71f1e/metabolomics_toolbox/code/base_functions/segment2D.m)
+
+Segments 2D NMR spectra into peaks. Produces a mask defining peak boundaries. 
+
+Graphical representation?
+
+Known bugs:
+
+Typical next steps: segment2D_2_TopSpin_bounds(), fine-tuning in TopSpin, drawing/fine-tuning in rNMR
+
+Tags: Manual Bucketing, Feature Selection/Extraction, 2D
+
+References:
