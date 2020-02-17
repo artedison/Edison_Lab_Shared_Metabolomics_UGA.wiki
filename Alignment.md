@@ -2,7 +2,7 @@ The exact locations of NMR peaks can change with various chemical factors and ma
 
 
 [Star Methods](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/star_align1D())
-Has the options:
+align to a reference spectrum, and include the following algorithms:
 [CCOW](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/CCOW())
 [PAFFT](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/PAFFT())
 [RAFFT](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/RAFFT())
@@ -11,7 +11,7 @@ PARCCOW
 
 
 [HCA-based (HATS-like) Methods](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/guide_align1D())
-Has the options:
+group the spectra by HCA and align the most similar ones first, combining groups as the algorithm proceeds. 
 [PAFFT](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/PAFFT())
 [RAFFT](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/RAFFT())
 [ICOSHIFT](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/icoshift())
