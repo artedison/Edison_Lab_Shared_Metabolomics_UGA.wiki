@@ -10,6 +10,6 @@ Not known.
 
 Typical next steps:
 
-Tags: [1D Plotting](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Plotting-1D)
+Tags: [Plotting 1D](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Plotting-1D)
 
 References:
