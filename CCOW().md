@@ -10,6 +10,6 @@ Known bugs:
 
 Typical next steps:
 
-Tags: alignment  [star_align1D()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/star_align1D())
+Tags: [alignment](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Alignment)  [star_align1D()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/star_align1D())
 
 References:
