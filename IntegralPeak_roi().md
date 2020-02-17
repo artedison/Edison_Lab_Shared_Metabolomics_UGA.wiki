@@ -8,6 +8,6 @@ Known bugs:
 
 Typical next steps: 
 
-Tags: ROI, [Feature Selection/Extraction](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Feature-Selection-Extraction)
+Tags: [Feature Selection/Extraction](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Feature-Selection-Extraction)
 
 References:
