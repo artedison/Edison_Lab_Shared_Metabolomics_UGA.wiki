@@ -1,5 +1,8 @@
 The toolbox provides several options for plotting 1D NMR spectra. 
 
+A simple plot of NMR spectra stacked:
+    [display1D()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/display1D())
+
 The most common way to plot is to use Matlab's plotr function, which reverses the x-axis (common for NMR spectra):
     [plotr()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/base_functions/plotr.m)
 
