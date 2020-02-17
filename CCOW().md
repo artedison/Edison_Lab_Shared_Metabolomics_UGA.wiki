@@ -10,6 +10,11 @@ Known bugs:
 
 Typical next steps:
 
-Tags: [alignment](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Alignment)  [star_align1D()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/star_align1D())
+Tags: [Normalization](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Normalization) [star_align1D()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/star_align1D())
 
 References:
+
+Niels-Peter Vest Nielsen, Jens Micheal Carstensen and Jørn Smedegaard 'Aligning of single and multiple
+wavelength chromatographic profiles for chemometric data analysis using correlation optimised warping'. J. Chrom. A 805(1998)17-35
+
+Correlation optimized warping and dynamic time warping as preprocessing methods for chromatographic Data. Giorgio Tomasi, Frans van den Berg and Claus Andersson, Journal of Chemometrics 18(2004)231-241
