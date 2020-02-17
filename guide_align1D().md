@@ -9,8 +9,8 @@ Known bugs:
 21JAN2019: FT had a problem with it: Error in SegLength=round(SegLength_range(spectra_distance)). 21JAN2019: MJ also had problems before that with guide_align1D().
 
 
-Typical next steps:
+Typical next steps: [normalization](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Normalization)
 
-Tags: alignment [star_align1D()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/star_align1D())
+Tags: [alignment](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Alignment) [star_align1D()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/star_align1D())
 
 References:
