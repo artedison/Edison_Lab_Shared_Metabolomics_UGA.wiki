@@ -12,4 +12,4 @@ Pre-9NOV2018 bugs not included as these were addressed.
 Typical next steps:
 [Setup1D()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Setup1D())
 
-Tags: [Importing Data](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Importing-Data) matlab bruker 
+Tags: [Importing-Data](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Importing-Data) matlab bruker [1D-Processing](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/1D-Processing)
