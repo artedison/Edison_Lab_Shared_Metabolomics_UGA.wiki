@@ -2,10 +2,9 @@
 
 Load all .ft files in the current directory or directory provided. Results in 'spectra' structure.
 
-Known bugs:
-none known
+Known bugs: none known
 
 Typical next steps: 
-Setup1D()
+[Setup1D()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Setup1D())
 
-Tags: import matlab NMRPipe
+Tags: [Importing-Data](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Importing-Data) NMRPipe
