@@ -6,8 +6,10 @@ Graphical representation?
 
 Known bugs:
 
-Typical next steps: [showBaseline()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/showBaseline()) [CorrectBl()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/CorrectBl())
-[CorrectBlAuto()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/CorrectBlAuto()) Normalization
+Typical previous steps: [showBaseline()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/showBaseline())
+
+Typical next steps: [CorrectBl()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/CorrectBl())
+[CorrectBlAuto()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/CorrectBlAuto()) [Normalization](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Normalization)
 
 Tags: [1D Processing](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/1D-Processing)
 
