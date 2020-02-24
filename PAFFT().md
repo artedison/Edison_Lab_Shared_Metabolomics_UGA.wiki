@@ -5,9 +5,13 @@ Alignment of spectral data to a reference using Fast Fourier Transform correlati
 Known bugs:
 Not known.
 
-Typical next steps: Visualize 
+Typical next steps: 
 
-Tags: [Alignment](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Alignment) FFT [star_align1D()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/star_align1D()) 
+Plot the spectra to inspect alignment, or use for MultiAlign Workflow
+
+Tags: 
+
+[Alignment](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Alignment) FFT [star_align1D()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/star_align1D()) 
 
 References:
 
