@@ -10,6 +10,6 @@ Known bugs:
 none known
 
 Typical next steps:
-re-running ([Setup1D()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Setup1D()))
+re-running ([Setup1D()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Setup1D())), [Remove ends](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/remove_ends()), [Remove regions](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/remove_region())
 
 Tags: [1D Processing](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/1D-Processing)
