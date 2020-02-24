@@ -6,7 +6,7 @@ Plots correlation/covariance projection of NMR spectrum to target chemical shift
 
 Graphical representation: NA
 
-Known bugs: NA
+Known bugs: [Feature extraction](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Feature-Selection-Extraction)
 
 Typical next steps: you might look into peaks with high signal and decide what to do next.
 
