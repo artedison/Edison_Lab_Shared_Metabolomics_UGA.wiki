@@ -12,4 +12,5 @@ Typical next steps:
 Tags: [Feature Selection/Extraction](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Feature-Selection-Extraction)
 
 References:
+
 SAA Sousa, A Magalhães, MMC Ferreira, Optimized Bucketing for NMR spectra: Three case studies. Chemometrics and Intelligent Laboratory Systems, 122, 93-102 (2013).
