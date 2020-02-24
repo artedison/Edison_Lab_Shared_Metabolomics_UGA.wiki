@@ -10,3 +10,4 @@ Typical next steps: Visualize
 Tags: [Alignment](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Alignment) FFT [star_align1D()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/star_align1D()) 
 
 References:
+Wong J.W.H., Durante C., Cartwright H.M. Application of fast Fourier transform cross-correlation for the alignment of large chromatographic and spectral datasets. Anal. Chem. 2005;77:5655–5661. doi: 10.1021/ac050619p.
