@@ -11,7 +11,7 @@ Known bugs:
 Typical next steps: you might look into peaks with high signal and decide what to do next.
 
 Tags:
-[Feature extraction](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Feature-Selection-Extraction)
+[Feature extraction](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Feature-Selection-Extraction), [1D processing](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/1D-Processing)
 
 References:
 
