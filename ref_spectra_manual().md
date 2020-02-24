@@ -6,8 +6,8 @@ Graphical representation?
 
 Known bugs:
 
-Typical next steps: Remove [ends](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/remove_ends()) / [regions](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/remove_region())
+Typical next steps: [Remove ends](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/remove_ends()), [Remove regions](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/remove_region())
 
-Tags: Referencing, [1D Processing](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/1D-Processing), [UI Stuff](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/UI-Stuff)
+Tags: [1D Processing](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/1D-Processing), [UI-Stuff](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/UI-Stuff)
 
 References:
