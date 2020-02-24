@@ -6,8 +6,8 @@ Graphical representation?
 
 Known bugs:
 
-Typical next steps: PCA, PLS-DA
+Usually run after: [nipalsPCA()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/nipalsPCA()), [opls()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/opls()), [plsCV()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/plsCV()), [plsPV()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/plsPV())
 
-Tags: PCA, PLS-DA, Group Separation, [Plotting 1D ](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Plotting-1D), [General Plotting](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/General-Plotting)
+Tags: [Group-Separation](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Group-Separation), [Plotting 1D ](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Plotting-1D), [General Plotting](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/General-Plotting)
 
 References:
