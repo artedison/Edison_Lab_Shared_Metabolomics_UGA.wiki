@@ -13,6 +13,8 @@ Known bugs:
  
 Typical next steps:
 
+look at the spectra
+
 Tags:
 alignment, [CCOW()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/CCOW()), PARCCOW, [PAFFT()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/PAFFT()), [RAFFT()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/RAFFT())
 
