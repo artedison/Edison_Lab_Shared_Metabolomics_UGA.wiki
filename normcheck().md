@@ -6,7 +6,8 @@ Graphical representation?
 
 Known bugs:
 
-Typical next steps:[normalize()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/base_functions/normalize.m)
+Typical next steps: [normalize()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/base_functions/normalize.m)
+After normalization, [Univariate-Statistics](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Univariate-Statistics) or [Scaling](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Scaling) spectra for multiviariate analysis
 
 Tags:[1D-Processing](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/1D-Processing), [Normalization](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Normalization)
 
