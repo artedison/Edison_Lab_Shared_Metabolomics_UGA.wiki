@@ -11,3 +11,6 @@ For plotting groups of spectra together by color:
 
 To put several plots together in the same figure:
     [MultiplePlot()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/MultiplePlot())
+
+For plotting the loadings (contributions of features towards the separation):
+[VisLoadings1D()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/VisLoadings1D())
