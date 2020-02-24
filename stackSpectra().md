@@ -12,6 +12,6 @@ Typical next steps:
 look at the stack spectra plot
 
 Tags:
-[1D Processing](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/1D-Processing)
+[1D Processing](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/1D-Processing), [general plotting](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/General-Plotting)
 
 References:
