@@ -7,8 +7,7 @@ Example: spectra_referenced=ref_spectra2D(spectra);
 
 There are optional arguments (see header in ref_spectra2D.m)
 
-Written by Chaevien Clendinen
-University of Florida, February 2015
+Written by Chaevien Clendinen, University of Florida, February 2015
 
 
 Known bugs:
