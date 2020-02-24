@@ -8,7 +8,7 @@ Known bugs: None
 
 Typical next steps: [Setup2D()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Setup2D())
 
-Tags: [2D Processing](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/2D-Processing), [Plotting 2D spectra](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Plotting-2D)
+Tags: [2D-Processing](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/2D-Processing), [Plotting-2D](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Plotting-2D)
 
 References:
 
