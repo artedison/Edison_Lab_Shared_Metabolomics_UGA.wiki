@@ -13,3 +13,5 @@ Typical next steps: [normalization](https://github.com/artedison/Edison_Lab_Shar
 Tags: [alignment](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Alignment) [star_align1D()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/star_align1D()) [guide_align1D()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/guide_align1D())
 
 References:
+
+Savorani F., Tomasi G., Engelsen S.B. icoshift: A versatile tool for the rapid alignment of 1D NMR spectra. J. Magn. Reson. 2010;202:190–202. doi: 10.1016/j.jmr.2009.11.012.
