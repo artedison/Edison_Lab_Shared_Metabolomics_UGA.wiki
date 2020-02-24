@@ -1,10 +1,7 @@
 [opls()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/base_functions/opls.m)
 
 A generic preprocessing method for multivariate data. It removes variation from X that is not correlated to Y.
-
-Known bugs:
-
-Typical next steps:
+(We usually don't use this function. We use a [PLS_Toolbox](https://eigenvector.com/software/pls-toolbox/) from Eigenvector Research, Inc.
 
 Tags: opls, pca, 
 
