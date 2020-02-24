@@ -4,6 +4,6 @@ Remove the empty/noisy regions on the ends of 1D NMR spectra (typically the solv
 
 Known bugs:
 
-Typical Next Steps: [remove_ends()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/remove_ends()) Plotting
+Typical Next Steps: [remove_ends()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/remove_ends())
 
-Tags: processing
+Tags: [1D-Processing](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/1D-Processing)
