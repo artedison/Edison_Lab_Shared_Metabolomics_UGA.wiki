@@ -9,6 +9,7 @@ A nifty function to generate visually distinct discrete color palette: [distingu
 Chemical shift referencing
 
 Assessing spectral alignment results
+Check for variance across samples (as in Do we need to normalize them?): [varcheck()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/varcheck())
 
 Spectral feature selection/extraction workflows
 
