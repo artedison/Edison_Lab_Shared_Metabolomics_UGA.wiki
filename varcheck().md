@@ -8,6 +8,6 @@ Known bugs:
 
 Typical next steps: [normalize()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/normalize())
 
-Tags: [1D-Processing](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/1D-Processing)
+Tags: [1D-Processing](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/1D-Processing), [General-Plotting](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/General-Plotting)
 
 References:
