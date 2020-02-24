@@ -12,7 +12,7 @@ Written by Chaevien Clendinen, University of Florida, February 2015
 
 Known bugs:
 
-Typical next steps: re-running ([Setup2D()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Setup2D()))
+Typical next steps: re-running ([Setup2D()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Setup2D())), [Remove ends](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/remove_ends()), [Remove regions](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/remove_region())
 
 Tags: [2D-Processing](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/2D-Processing)
 
