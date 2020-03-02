@@ -6,7 +6,7 @@ Graphical representation?
 
 Known bugs: None
 
-Usually run after: [2D-Group-Separation](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Group-Separation)
+Usually run after: [Group Separation](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Group-Separation)
 
 Tags: [Group-Separation](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Group-Separation), [General-Plotting](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/General-Plotting),[Plotting 2D](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Plotting-2D)
 
