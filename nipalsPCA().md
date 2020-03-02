@@ -2,7 +2,7 @@
 
 PCA=nipalsPCA(X,components)
 
-Calculates first 'components' principal components of X by NIPALS algorithm and outputs an array with scores, loadings, and variance for each principal
+Calculates first 'components' principal components of X by NIPALS (Nonlinear Iterative Partial Least Squares) algorithm and outputs an array with scores, loadings, and variance for each principal. 
 
 Graphical representation: NA
 
