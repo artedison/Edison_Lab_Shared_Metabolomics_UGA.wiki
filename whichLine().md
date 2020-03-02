@@ -5,7 +5,7 @@ Activates the data cursor in the active figure window to provide the row number 
 Graphical representation?
 
 Known bugs:
-Not known.
+Don't zoom the figure before running this function.
 
 Typical next steps: 
 
