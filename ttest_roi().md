@@ -4,7 +4,7 @@ Plots spectra so a region of interest (ROIs) can be selected. This region of int
 
 Graphical representation?
 
-Known bugs:
+Known bugs: None known
 
 Typical next steps: 
 
