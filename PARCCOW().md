@@ -8,7 +8,7 @@ Known bugs:
 
 Typical next steps:
 
-Tags:
+Tags: [Alignment](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Alignment)
 
 References:
 
