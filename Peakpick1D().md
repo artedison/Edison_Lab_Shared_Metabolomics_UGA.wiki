@@ -7,7 +7,7 @@ Graphical representation?
 Known bugs:
 Not known.
 
-Typical next steps: [Group Separation](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Group-Separation), [Compound ID](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Compound-ID), Univariate Statistics (known features), [Multivariate Statistics](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Multivariate-Statistics), [Univariate Statistics](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Univariate-Statistics)
+Typical next steps: [Group Separation](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Group-Separation), [Compound ID](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Compound-ID), [Multivariate Statistics](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Multivariate-Statistics), [Univariate Statistics](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Univariate-Statistics)
 
 Tags: [Feature Selection/Extraction](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Feature-Selection-Extraction)
 
