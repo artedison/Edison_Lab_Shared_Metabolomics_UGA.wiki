@@ -7,4 +7,4 @@ Known bugs: none known
 Typical next steps: 
 [Setup1D()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Setup1D())
 
-Tags: [Importing-Data](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Importing-Data) [NMRpipe](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/NMRpipe)
+Tags: [Importing-Data](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Importing-Data), [NMRpipe](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/NMRpipe)
