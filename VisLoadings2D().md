@@ -6,8 +6,8 @@ Graphical representation?
 
 Known bugs: None
 
-Typical next steps:
+Usually run after: [2D-Group-Separation](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Group-Separation)
 
-Tags: PCA, PLS, [Plotting 2D](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Plotting-2D)
+Tags: [Group-Separation](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Group-Separation), [General-Plotting](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/General-Plotting),[Plotting 2D](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Plotting-2D)
 
 References:
