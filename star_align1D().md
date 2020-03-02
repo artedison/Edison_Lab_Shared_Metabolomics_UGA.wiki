@@ -16,6 +16,6 @@ Typical next steps:
 look at the spectra
 
 Tags:
-[alignment](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Alignment), [CCOW()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/CCOW()), PARCCOW, [PAFFT()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/PAFFT()), [RAFFT()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/RAFFT()), [1D processing](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/1D-Processing)
+[alignment](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Alignment), [CCOW()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/CCOW()), [PARCCOW()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/PARCCOW()), [PAFFT()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/PAFFT()), [RAFFT()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/RAFFT()), [1D processing](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/1D-Processing)
 
 References:
