@@ -35,4 +35,4 @@ Broad Categories:
 
 Toolbox Map:
 
-![Metabolomics toolbox map](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/images/Toolbox_MainWorkflows_FlowChart_v0.3.pdf)
+![Metabolomics toolbox map](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/images/Toolbox_MainWorkflows_FlowChart_v0.3-01.png)
