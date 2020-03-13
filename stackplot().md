@@ -4,7 +4,7 @@ Plots 'stacked' contour plot of 2D spectra. Allows colors to be defined for diff
 
 Graphical representation?
 
-Known bugs:
+Known bugs: Error if plot more than 100 spectra (if not providing Y)
 
 Typical next steps: 
 
