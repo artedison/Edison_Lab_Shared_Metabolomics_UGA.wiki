@@ -1,4 +1,4 @@
-The toolbox provides several options for plotting 1D NMR spectra. 
+The toolbox provides several options for plotting 1D NMR spectra. See more general plotting stuff[here](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/General-Plotting)
 
 A simple plot of NMR spectra stacked:
     [display1D()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/display1D())
