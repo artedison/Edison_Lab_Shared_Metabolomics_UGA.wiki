@@ -33,6 +33,8 @@ Broad Categories:
 
 * [UI-Stuff](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/UI-Stuff)
 
+* [Spectral simulation](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/spectral-simulation)
+
 Toolbox Map:
 
 ![Metabolomics toolbox map](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/images/Toolbox_MainWorkflows_FlowChart_v0.3-01.png)
