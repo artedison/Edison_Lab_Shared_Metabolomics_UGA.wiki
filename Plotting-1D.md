@@ -14,3 +14,8 @@ To put several plots together in the same figure:
 
 For plotting the loadings (contributions of features towards the separation):
 [VisLoadings1D()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/VisLoadings1D())
+
+
+Modifications of Spectral (plotr-style) Plots:
+
+highlight region(s) of interest 
