@@ -1,6 +1,6 @@
 [plot_spec()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/base_functions/plot_spec.m)
 
-Plots NMR spectra by color depending on group identity as specified in arguments.
+Plots NMR spectra by color depending on group identity as specified in arguments. Relies on metadata from RT's sample randomization python script.
 
 (add example image)
 
