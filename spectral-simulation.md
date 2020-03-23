@@ -1,0 +1,1 @@
+This workflow provides an approach for simulating random or biological spectra, which can be used for method testing. For more information, look into [here](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/spec_simulation/readme.md).
