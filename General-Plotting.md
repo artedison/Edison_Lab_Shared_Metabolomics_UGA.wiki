@@ -4,13 +4,13 @@ Data visualization is a critical component of high-resolution NMR data analysis.
 
 [Plotting 2D Spectra](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Plotting-2D)
 
-A nifty function to generate visually distinct discrete color palette: [distinguishable_colors()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/distinguishable_colors())
+A nifty function to generate visually distinct discrete color palette: [distinguishable_colors](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/distinguishable_colors)
 
 Chemical shift referencing
 
 Assessing spectral alignment results
 
-Check for variance across samples (as in Do we need to normalize them?): [varcheck()](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/varcheck())
+Check for variance across samples (as in Do we need to normalize them?): [varcheck](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/varcheck)
 
 Spectral feature selection/extraction workflows
 
