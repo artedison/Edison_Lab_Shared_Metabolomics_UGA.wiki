@@ -18,4 +18,4 @@ For 2D spectra, the corresponding functions are:
 For data processed in TopSpin: 
 [Load2D](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Load2D)
 
-Next Steps: see [1D-Processing](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/1D-Processing) or 
+Next Steps: see [1D-Processing](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/1D-Processing) or [2D-Processing](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/2D-Processing)
