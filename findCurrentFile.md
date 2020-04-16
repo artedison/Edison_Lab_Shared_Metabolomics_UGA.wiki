@@ -1,4 +1,4 @@
-findCurrentFile
+[findCurrentFile](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/c49b9f430599a5fcf1440196aeac25adc612d9b5/metabolomics_toolbox/code/findCurrentFile.m)
 
 Finds and returns the local parent directory (one up from  file location), file location, and filename for the workflow being run  within the MATLAB editor. Intended use is for building directory tree  structures of local filepaths at the beginning of a workflow run to avoid  dependence on manual input for adding files to path and navigation.
 
