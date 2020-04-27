@@ -3,9 +3,9 @@
 Description: This function is automatically called by the 'integrate' function Generates a series of matlab figures showing plots for all designated spectral peaks for
 all samples used when calling the 'integrate' function. Figures are seperated according to whether they show wild-type sample data or mutant
 sample data. Each spectral peak's figure data is placed in a directory labeled according to the ppm value of the peak within a master
-'Integrals' Directory generated in the currnt directory used when calling the function. 
+'Integrals' Directory generated in the current directory used when calling the function. 
 Plots show a blue line outlining the spectral peak area used for integration of the whole peak (TA) and a red line depicting the baseline integrated and subtracted from the total peak integration value (BA), generating a Peak
-integral value (PA) for each sample. This function and the corresponding 'integrate' function only work for pairwise peak integration comparissons
+integral value (PA) for each sample. This function and the corresponding 'integrate' function only work for pairwise peak integration comparisons
 
 Graphical Representation: 
 
