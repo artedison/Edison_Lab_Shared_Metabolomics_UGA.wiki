@@ -4,7 +4,7 @@ This function displays PCA or PLS model scores plots for 1-3 components specifie
 
 Graphical representation?
 
-Known bugs:
+Known bugs:  Depends on Matlab's Image Processing toolbox (as of 2020)
 
 Typical next steps: [VisLoadings1D](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/VisLoadings1D), [VisLoadings2D](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/VisLoadings2D)
 
