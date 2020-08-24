@@ -1,4 +1,4 @@
-[integrate](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/msystems_ridA_functions/integrate.m)
+[integrate_AJB](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/msystems_ridA_functions/integrate_AJB.m)
 
 Description: Integrate the area under the NMR curve between designated right and left ppm boundaries for all X-value arrays in X_input, subtracting the baseline area (line draw between two boundries) from total area.
 
