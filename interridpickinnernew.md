@@ -2,8 +2,7 @@
 
 interridpickinnernew(input,mathere,timehere,ppmhere,titlehere,vislen,defaultinput)
 
-this function plot the ridge and give interactive picking click the ridge once(odd times), you will get the ridge recorded. If you click it even times, it will not be selected. Some of the older version of this code can be found at [ridgeTracing_clusterPeaks_interactive_2](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/ridgeTracing_clusterPeaks_interactive_2)
-
+This function plot the ridge and give interactive picking. By clicking the ridge once(odd times). You will get the ridge recorded. If you click it even times, it will not be selected (deselected). Some of the older version of this code can be found at [ridgeTracing_clusterPeaks_interactive_2](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/ridgeTracing_clusterPeaks_interactive_2)
 
 Graphical representation: there should be a graph here but it haven't be here
 
