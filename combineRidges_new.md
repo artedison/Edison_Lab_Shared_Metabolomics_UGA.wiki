@@ -1,5 +1,7 @@
 [combineRidges_new](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/ridge_tracking/ridgetracing_newmeth/combineRidges_new.m)
 
+combineRidges_new(Samples,compoundList,samples,sampleKey)
+
 This function will convert the sample data structure into a compound data structure. Used to simplify the next step (such as plotting). If you are running functions/workflows from ridge_tracking folder use this function; If you are running functions/workflows in HRMAS folder, run [combineRidges](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/combineRidges)
 
 Graphical representation: NA
