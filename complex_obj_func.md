@@ -12,6 +12,6 @@ Known bugs: None
 
 Typical next steps: look at the evaluation values returned from this function
 
-Tags: NA
+Tags: [ridge tracking](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/ridge-tracking)
 
 References: None
