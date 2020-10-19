@@ -1,6 +1,6 @@
 [splitBucket](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/mtj_gg_buckets/splitBucket.m)
 
-Description: Allows the user to split an existing bucket by clicking at the point where the bucket should be provided. Accessory function for refineBuckets() .
+Description: Allows the user to split an existing bucket by clicking at the point where the bucket should be provided. Accessory function for refineBuckets .
 
 Graphical Representation: 
 

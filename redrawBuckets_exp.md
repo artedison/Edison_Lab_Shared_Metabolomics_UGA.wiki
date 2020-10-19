@@ -1,6 +1,6 @@
 [redrawBuckets_exp](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/mtj_gg_buckets/redrawBuckets_exp.m)
 
-Description: Variant of redrawBucket() adopted for expand bucket option in refineBuckets().
+Description: Variant of redrawBucket adopted for expand bucket option in refineBuckets.
 
 Graphical Representation: 
 

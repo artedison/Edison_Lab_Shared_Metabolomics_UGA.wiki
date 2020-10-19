@@ -1,6 +1,6 @@
 [combineBuckets](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/mtj_gg_buckets/combineBuckets.m)
 
-Description: Allows the user to draw a rectangle to select buckets to combine into one. Accessory function for refineBuckets() .
+Description: Allows the user to draw a rectangle to select buckets to combine into one. Accessory function for refineBuckets .
 
 Graphical Representation: 
 

@@ -1,6 +1,6 @@
 [selectBucket](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/mtj_gg_buckets/selectBucket.m)
 
-Description: Allows the user to click a region of interest (e.g. bucket) to select it. Previous accessory function for refineBuckets() .
+Description: Allows the user to click a region of interest (e.g. bucket) to select it. Previous accessory function for refineBuckets .
 
 Graphical Representation: 
 

@@ -1,6 +1,6 @@
 [selectBuckets](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/mtj_gg_buckets/selectBuckets.m)
 
-Description: Allows the user to select one or more buckets by drawing a rectangle to touch them. Accessory function for refineBuckets() .
+Description: Allows the user to select one or more buckets by drawing a rectangle to touch them. Accessory function for refineBuckets .
 
 Graphical Representation: 
 
