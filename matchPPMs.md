@@ -1,16 +1,11 @@
-[matchPPMs](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/feafe2af4b056b8825dbcdba9631fdaa249de5c9/metabolomics_toolbox/code/manual_binning/matchPPMs.m)
+[matchPPMs](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/mtj_gg_buckets/matchPPMs.m)
 
-matchPPMs(selectPPMs,allPPMs)
+Description: duplicate (does it get caught?)
 
-Find closest ppm values to a set. Often used to find index of corresponding ppm
+Graphical Representation: 
 
-Graphical representation: NA
+Known bugs: nan
 
-Known bugs: NA
+Typical next steps: nan
 
-Typical next steps: it will return the index of ppm in selectPPMs, so do what you want with index.
-
-Tags:
-[1D Processing](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/1D-Processing)
-
-References: NA
+Tags: [Useful-MATLAB-Operations](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Useful-MATLAB-Operations), [opt_bucket-Pipeline](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/opt_bucket-Pipeline)

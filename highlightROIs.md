@@ -1,14 +1,11 @@
-[highlightROIs](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/8002f7290b94bd86d6f75e7748812246519103cc/metabolomics_toolbox/code/manual_binning/highlightROIs.m)
+[highlightROIs](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/mtj_gg_buckets/highlightROIs.m)
 
-Highlights spectral region(s) supplied as a list of ppm boundaries. Adds to the most recently generated (active) spectral plot. 
+Description: Duplicate (does it get caught?)
 
-Graphical representation would be great here.
+Graphical Representation: 
 
-Known bugs: none. Height of the highlight boxes defaults to a 0.1X greater than the maximum intensity, but this can be changed.
+Known bugs: Is this a bug, or not?
 
-Typical next steps: gatherROIsfromFigures
+Typical next steps: nan
 
-Tags: [General Plotting](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/General-Plotting),  [Plotting 1D](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Plotting-1D)
-
-References: none
-
+Tags: [General-Plotting](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/General-Plotting), [Plotting-1D](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Plotting-1D), [opt_bucket-Pipeline](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/opt_bucket-Pipeline)

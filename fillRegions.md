@@ -8,4 +8,4 @@ Known bugs: none
 
 Typical next steps: [Subset-matrix](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Subset-matrix), [General-Plotting](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/General-Plotting)
 
-Tags: [Useful-MATLAB-Operations](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Useful-MATLAB-Operations), [opt_bucketPipeline](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/opt_bucketPipeline)
+Tags: [Useful-MATLAB-Operations](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Useful-MATLAB-Operations), [opt_bucket-Pipeline](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/opt_bucket-Pipeline)

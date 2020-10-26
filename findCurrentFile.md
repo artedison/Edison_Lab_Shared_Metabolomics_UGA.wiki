@@ -1,15 +1,11 @@
-[findCurrentFile](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/c49b9f430599a5fcf1440196aeac25adc612d9b5/metabolomics_toolbox/code/findCurrentFile.m)
+[findCurrentFile](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/mtj_gg_buckets/findCurrentFile.m)
 
-Finds and returns the local parent directory (one up from  file location), file location, and filename for the workflow being run  within the MATLAB editor. Intended use is for building directory tree  structures of local filepaths at the beginning of a workflow run to avoid  dependence on manual input for adding files to path and navigation.
+Description: Reports the local file location for the file from which it is called. Useful for defining concrete filepaths for workflows and their directories in a way that works across machines.
 
-No graphical representation
+Graphical Representation: 
 
-Known bugs: none
+Known bugs: none, but untested in DOS environment
 
-Typical next steps: Store directory locations for the workflow, add the project directory to the MATLAB path
+Typical next steps: nan
 
-Tags: see [Importing Data](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Importing-Data) and [1D-Processing](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/1D-Processing)
-
-References: 
-modified from: https://www.mathworks.com/matlabcentral/answers/81148-get-path-from-running-script#answer_395208
-related: matlab.desktop.editor.getAll from https://www.mathworks.com/matlabcentral/answers/119438-how-can-i-create-a-list-of-m-files-currently-open-in-the-editor#answer_126434
+Tags: [Useful-MATLAB-Operations](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Useful-MATLAB-Operations), [Reproducibility](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Reproducibility), [Data-Storage-using-Structures](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Data-Storage-using-Structures), [opt_bucket-Pipeline](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/opt_bucket-Pipeline)
