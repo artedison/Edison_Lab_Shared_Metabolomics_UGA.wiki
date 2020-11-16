@@ -8,6 +8,7 @@ Typical next steps:
 [Univariate Statistics](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Univariate-Statistics)
 [Multivariate Statistics](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Multivariate-Statistics)
 [Compound ID](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Compound-ID)
+Also see: [opt_bucket Pipeline](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/opt_bucket-Pipeline)
 
 Tags: [Feature Selection/Extraction](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Feature-Selection-Extraction)
 
