@@ -1,4 +1,4 @@
-[StackSTOCSYall_v3](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/Biosorter-Analysis/Biosorter Integration/StackSTOCSYall_v3.m)
+[StackSTOCSYall_v3](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/Biosorter-Analysis/Biosorter_Integration/StackSTOCSYall_v3.m)
 
 Description: Calculate correlations and covariances for stacked STOCSY traces for all glycans as drivers
 
