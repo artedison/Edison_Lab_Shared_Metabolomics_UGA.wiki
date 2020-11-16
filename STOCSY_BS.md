@@ -1,4 +1,4 @@
-[STOCSY_BS](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/Biosorter-Analysis/Biosorter Integration/STOCSY_BS.m)
+[STOCSY_BS](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/Biosorter-Analysis/Biosorter_Integration/STOCSY_BS.m)
 
 Description: Plots correlation projection of NMR spectrum/MS pseudo-peaks and/or worm distribution to target driver peak or response vector
 
