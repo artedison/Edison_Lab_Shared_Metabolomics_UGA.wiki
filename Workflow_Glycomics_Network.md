@@ -1,6 +1,6 @@
 [Workflow_Glycomics_Network](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/Biosorter-Analysis/Biosorter_Integration/Workflow_Glycomics_Network.m)
 
-Description: nan
+Description: This workflow constructs a correlation network between Biosorter nodes, NMR binned features, and glycomics measured by MS. It also includes a section of drawing stacked NMR STOCSY traces to each glycan.
 
 Graphical Representation: 
 
