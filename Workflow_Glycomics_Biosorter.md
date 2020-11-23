@@ -1,6 +1,6 @@
 [Workflow_Glycomics_Biosorter](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/Biosorter-Analysis/Biosorter_Integration/Workflow_Glycomics_Biosorter.m)
 
-Description: nan
+Description: This workflow includes steps for STOCSY on integrated Biosorter data and glycomics data measured by MS.
 
 Graphical Representation: 
 
