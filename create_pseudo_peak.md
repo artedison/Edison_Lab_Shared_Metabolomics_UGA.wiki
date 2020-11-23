@@ -1,4 +1,4 @@
-[create_pseudo_peak](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/Biosorter-Analysis/Biosorter——Integration/create_pseudo_peak.m)
+[create_pseudo_peak](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/Biosorter-Analysis/Biosorter_Integration/create_pseudo_peak.m)
 
 Description: Creat pseudo-gaussian curves for discrete input data.
 
