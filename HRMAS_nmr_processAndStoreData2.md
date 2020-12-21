@@ -8,4 +8,4 @@ Known bugs: nan
 
 Typical next steps: nan
 
-Tags: nan, [opt_bucket-Pipeline](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/opt_bucket-Pipeline)
+Tags: nan, [opt_bucket-Extension-Pipeline](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/opt_bucket-Extension-Pipeline)

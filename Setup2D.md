@@ -8,6 +8,6 @@ Known bugs: None
 
 Typical next steps: [stackplot](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/stackplot), [ref_spectra2D](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/ref_spectra2D)
 
-Tags: [2D Processing](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/2D-Processing)
+Tags: [2D-Processing](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/2D-Processing)
 
 References:

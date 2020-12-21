@@ -8,4 +8,4 @@ Known bugs: none
 
 Typical next steps: [normalize](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/normalize), [1D-Processing](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/1D-Processing)
 
-Tags: [Data-Storage-using-Structures](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Data-Storage-using-Structures), [opt_bucket-Pipeline](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/opt_bucket-Pipeline)
+Tags: [Data-Storage-using-Structures](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Data-Storage-using-Structures), [opt_bucket-Extension-Pipeline](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/opt_bucket-Extension-Pipeline)

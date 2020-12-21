@@ -10,7 +10,7 @@ Known bugs: None
 
 Typical next steps: This is a inner function of ridge tracking function [ridgetrace_power2_ext](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/ridgetrace_power2_ext)
 
-Tags: [ridge tracking](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/ridge-tracking)
+Tags: [RidgeTracking](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/ridge-tracking)
 
 References:
 

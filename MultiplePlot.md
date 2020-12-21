@@ -8,4 +8,4 @@ Known bugs: none known
 
 Typical next steps: Export plot as .jpg or .pdf
 
-Tags: [Plotting 1D](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Plotting-1D)
+Tags: [Plotting-1D](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Plotting-1D)

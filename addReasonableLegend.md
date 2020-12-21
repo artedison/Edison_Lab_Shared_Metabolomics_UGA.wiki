@@ -8,4 +8,4 @@ Known bugs: none
 
 Typical next steps: nan
 
-Tags: [General-Plotting](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/General-Plotting), [opt_bucket-Pipeline](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/opt_bucket-Pipeline)
+Tags: [General-Plotting](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/General-Plotting), [opt_bucket-Extension-Pipeline](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/opt_bucket-Extension-Pipeline)

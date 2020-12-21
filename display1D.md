@@ -10,6 +10,6 @@ Known bugs: None
 
 Typical next steps: Anything For eg: [whichLine](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/whichLine) [highlightLine](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/highlightLine) 
 
-Tags: [Plotting 1D](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Plotting-1D)
+Tags: [Plotting-1D](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Plotting-1D)
 
 References: None

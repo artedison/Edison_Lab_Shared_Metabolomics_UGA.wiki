@@ -10,7 +10,7 @@ Known bugs: None
 
 Typical next steps: analyze and plotting the tracked peaks. See example in this [script](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/b1f19e127b11a71e71018a1b800a1d557bb09351/metabolomics_toolbox/code/ridge_tracking/ridgetracing_paper_workflow/repeat.experimental.tracing.pre.m). E.g. [stackSpectra_paintRidges_3return](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/stackSpectra_paintRidges_3return)
 
-Tags: [ridge tracking](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/ridge-tracking)
+Tags: [RidgeTracking](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/ridge-tracking)
 
 References:
 

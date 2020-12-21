@@ -7,6 +7,6 @@ Known bugs:
 
 Typical next steps: 
 
-Tags: [1D Processing](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/1D-Processing) 
+Tags: [1D-Processing](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/1D-Processing) 
 
 References:

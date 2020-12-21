@@ -11,6 +11,6 @@ Known bugs: NA
 Typical next steps: visualize the PCA by loading or score plot
 [VisLoadings1Dpeak](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/VisLoadings1Dpeak)/[VisLoadings1D](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/VisLoadings1D), [VisScores](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/VisScores)/[VisScoresLabel](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/VisScoresLabel)
 
-Tags: [Group Separation](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Group-Separation)
+Tags: [Group-Separation](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Group-Separation)
 
 References: Not show in script but should have one

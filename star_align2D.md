@@ -9,6 +9,6 @@ Not known.
 
 Typical next steps:
 
-Tags: [alignment](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Alignment), [2D processing?](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/2D-Processing)
+Tags: [Alignment](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Alignment), [2D processing?](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/2D-Processing)
 
 References:

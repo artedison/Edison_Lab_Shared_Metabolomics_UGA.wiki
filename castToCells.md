@@ -8,4 +8,4 @@ Known bugs: none
 
 Typical next steps: nan
 
-Tags: [Useful-MATLAB-Operations](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Useful-MATLAB-Operations), [opt_bucket-Pipeline](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/opt_bucket-Pipeline)
+Tags: [Utilities](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Utilities), [opt_bucket-Extension-Pipeline](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/opt_bucket-Extension-Pipeline)

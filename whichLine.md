@@ -9,6 +9,6 @@ Don't zoom the figure before running this function.
 
 Typical next steps: 
 
-Tags: [UI-stuff](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/UI-Stuff), [whichLineCallback](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/whichLineCallback)
+Tags: [UI-Stuff](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/UI-Stuff), [whichLineCallback](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/whichLineCallback)
 
 References:

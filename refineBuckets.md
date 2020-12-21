@@ -8,4 +8,4 @@ Known bugs: Undo/redo capabilities are still under development and may not be re
 
 Typical next steps: [plotBuckets](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/plotBuckets), [integrateROIs](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/integrateROIs)
 
-Tags: [Feature-Selection-Extraction](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Feature-Selection-Extraction), [opt_bucket-Extension-Pipeline](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/opt_bucket-Extension-Pipeline), [opt_bucket-Pipeline](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/opt_bucket-Pipeline)
+Tags: [Feature-Selection-Extraction](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Feature-Selection-Extraction), [opt_bucket-Extension-Pipeline](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/opt_bucket-Extension-Pipeline), [opt_bucket-Extension-Pipeline](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/opt_bucket-Extension-Pipeline)

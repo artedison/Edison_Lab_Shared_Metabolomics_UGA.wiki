@@ -10,7 +10,7 @@ Not known.
 
 Typical next steps: [normalization](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Normalization)
 
-Tags: [alignment](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Alignment) [star_align1D](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/star_align1D) [guide_align1D](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/guide_align1D)
+Tags: [Alignment](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Alignment) [star_align1D](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/star_align1D) [guide_align1D](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/guide_align1D)
 
 References:
 

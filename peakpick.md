@@ -15,8 +15,8 @@ and
 [Peakpick1D](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Peakpick1D)
 
 Tags:
-[1D Processing](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/1D-Processing), 
-[Feature Extraction/Selection](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Feature-Selection-Extraction)
+[1D-Processing](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/1D-Processing), 
+[Feature-Selection-Extraction](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Feature-Selection-Extraction)
 
 References:
 P. Blümler 1/03

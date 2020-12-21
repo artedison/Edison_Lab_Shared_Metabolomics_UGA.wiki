@@ -9,6 +9,6 @@ Known bugs:
 Typical next steps:
 
 Tags:
-[2D Processing](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/2D-Processing)
+[2D-Processing](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/2D-Processing)
 [Feature Selection Extraction](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Feature-Selection-Extraction)
 References:

@@ -6,6 +6,6 @@ Graphical Representation:
 
 Known bugs: none
 
-Typical next steps: [Subset-matrix](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Subset-matrix), [General-Plotting](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/General-Plotting)
+Typical next steps: [Utilities](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Utilities), [General-Plotting](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/General-Plotting)
 
-Tags: [Useful-MATLAB-Operations](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Useful-MATLAB-Operations), [opt_bucket-Pipeline](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/opt_bucket-Pipeline)
+Tags: [Utilities](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Utilities), [opt_bucket-Extension-Pipeline](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/opt_bucket-Extension-Pipeline)

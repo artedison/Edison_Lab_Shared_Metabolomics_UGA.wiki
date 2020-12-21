@@ -12,7 +12,7 @@ Typical next steps: plotting, See example in the [workflow](https://github.com/a
 
 Tags:
 
-Transformation? [ridge tracking](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/ridge-tracking)
+Transformation? [RidgeTracking](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/ridge-tracking)
 
 References:
 

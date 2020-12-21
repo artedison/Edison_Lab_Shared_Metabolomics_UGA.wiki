@@ -10,5 +10,5 @@ Typical next steps:
 Referencing ([ref_spectra](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/ref_spectra))
 Plot spectra (plotting functions)
 
-Tags: [1D processing](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/1D-Processing)
+Tags: [1D-Processing](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/1D-Processing)
 

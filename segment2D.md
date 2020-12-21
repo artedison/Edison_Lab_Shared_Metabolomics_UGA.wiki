@@ -8,6 +8,6 @@ Known bugs: no known bugs, but overlapping ROIs (regions of interest) are not al
 
 Typical next steps: segment2D_2_TopSpin_bounds, fine-tuning in TopSpin, drawing/fine-tuning in rNMR
 
-Tags: [Manual Bucketing](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Manual-Bucketing), [Feature Selection/Extraction](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Feature-Selection-Extraction), [2D](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/2D-Processing)
+Tags: [Manual-Bucketing](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Manual-Bucketing), [Feature-Selection-Extraction](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Feature-Selection-Extraction), [2D-Processing](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/2D-Processing)
 
 References:

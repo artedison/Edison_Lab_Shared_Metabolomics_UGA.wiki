@@ -8,6 +8,6 @@ Known bugs: None known
 
 Typical next steps: 
 
-Tags: [Univariate Statistics](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Univariate-Statistics)
+Tags: [Univariate-Statistics](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Univariate-Statistics)
 
 References:

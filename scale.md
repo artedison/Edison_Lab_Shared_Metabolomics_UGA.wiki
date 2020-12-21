@@ -12,6 +12,6 @@ Known bugs: NA
 Typical next steps: [varcheck](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/varcheck)
 
 Tags:
-[1D Processing](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/1D-Processing)
+[1D-Processing](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/1D-Processing)
 
 References:
