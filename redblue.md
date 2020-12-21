@@ -1,0 +1,12 @@
+[redblue](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/Edison_Lab_Shared_Metabolomics_UGA/metabolomics_toolbox/code/base_functions/redblue.m)
+
+Description: Shades of red and blue color map
+REDBLUE(M), is an M-by-3 matrix that defines a colormap. The colors begin with bright blue, range through shades of blue to white, and then through shades of red to bright red. REDBLUE, by itself, is the same length as the current figure's colormap. If no figure exists, MATLAB creates one. For example, to reset the colormap of the current figure: colormap(redblue)
+
+Graphical Representation: 
+
+Known bugs: nan
+
+Typical next steps: nan
+
+Tags: [Utilities](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Utilities), [Plotting-1D](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Plotting-1D)

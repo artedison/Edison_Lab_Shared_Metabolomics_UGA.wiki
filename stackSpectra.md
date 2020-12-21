@@ -1,17 +1,11 @@
-[stackSpectra](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/c323709bfee578217aea42563df3d5426993ef57/metabolomics_toolbox/code/HR_MAS/stackSpectra.m)
+[stackSpectra](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/HR_MAS/stackSpectra.m)
 
-stackSpectra(matrix,currentppm,horzshift,vertshift,plotTitle)
+Description: Basic stack plot function used forvisualizing CIVM datasets over time. Several variations exist for plotting ridges, coloring the spectra, and coding nonuniform time in the stacking axis.
 
-This function plots spectra sequentially so that trends can be seen for peaks across samples instead of simply overlaying them. The plot is functionally like plot, but uses area instead so that the area under each spectrum blocks what lies behind it. This is critical for interpretability. Exporting this in a vectorized way, however, takes forever if possible at all.
+Graphical Representation: 
 
-Graphical representation: NA
+Known bugs: nan
 
-Known bugs: NA
+Typical next steps: [Export to .jpg or .pdf format (see notes here)](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Export to .jpg or .pdf format (see notes here))Export to .jpg or .pdf format (see notes here)
 
-Typical next steps:
-look at the stack spectra plot
-
-Tags:
-[1D-Processing](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/1D-Processing), [general plotting](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/General-Plotting)
-
-References:
+Tags: CIVM-NMR, [HRMAS](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/HRMAS), [General-Plotting](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/General-Plotting), [Plotting-1D](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Plotting-1D)
