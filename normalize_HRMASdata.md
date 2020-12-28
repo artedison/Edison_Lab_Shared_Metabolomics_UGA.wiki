@@ -8,4 +8,4 @@ Known bugs: nan
 
 Typical next steps: [HRMAS_nmr_processAndStoreData4, stackSpectra](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/HRMAS_nmr_processAndStoreData4, stackSpectra)HRMAS_nmr_processAndStoreData4, stackSpectra
 
-Tags: CIVM-NMR, [HRMAS](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/HRMAS), [UI-Stuff](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/UI-Stuff), [Normalization](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Normalization)
+Tags: [CIVM-NMR](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/CIVM-NMR), [HRMAS](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/HRMAS), [UI-Stuff](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/UI-Stuff), [Normalization](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Normalization)

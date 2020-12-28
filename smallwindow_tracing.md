@@ -8,4 +8,4 @@ Known bugs: nan
 
 Typical next steps: nan
 
-Tags: RidgeTracking
+Tags: [Ridge-Tracking](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Ridge-Tracking)

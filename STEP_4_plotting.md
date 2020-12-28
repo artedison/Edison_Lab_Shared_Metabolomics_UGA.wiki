@@ -8,4 +8,4 @@ Known bugs: nan
 
 Typical next steps: [Export to .jpg or .pdf format (see notes here)](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Export to .jpg or .pdf format (see notes here))Export to .jpg or .pdf format (see notes here)
 
-Tags: CIVM-NMR, [HRMAS](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/HRMAS), [Ridge-Tracking](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Ridge-Tracking), [General-Plotting](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/General-Plotting)
+Tags: [CIVM-NMR](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/CIVM-NMR), [HRMAS](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/HRMAS), [Ridge-Tracking](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Ridge-Tracking), [General-Plotting](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/General-Plotting)

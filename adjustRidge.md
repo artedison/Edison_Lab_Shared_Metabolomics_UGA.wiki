@@ -8,4 +8,4 @@ Known bugs: none
 
 Typical next steps: [STEP_2_ridge_tracing, STEP_3_combining_ridges](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/STEP_2_ridge_tracing, STEP_3_combining_ridges)STEP_2_ridge_tracing, STEP_3_combining_ridges
 
-Tags: CIVM-NMR, [HRMAS](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/HRMAS), [Ridge-Tracking](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Ridge-Tracking), [Feature-Selection-Extraction](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Feature-Selection-Extraction)
+Tags: [CIVM-NMR](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/CIVM-NMR), [HRMAS](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/HRMAS), [Ridge-Tracking](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Ridge-Tracking), [Feature-Selection-Extraction](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Feature-Selection-Extraction)

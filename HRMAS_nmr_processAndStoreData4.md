@@ -8,4 +8,4 @@ Known bugs: nan
 
 Typical next steps: [stackSpectra, STEP_1_processing_combine_samples](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/stackSpectra, STEP_1_processing_combine_samples)stackSpectra, STEP_1_processing_combine_samples
 
-Tags: CIVM-NMR, [HRMAS](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/HRMAS), Reproducibility, [Importing-Data](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Importing-Data)
+Tags: [CIVM-NMR](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/CIVM-NMR), [HRMAS](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/HRMAS), [Reproducibility](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Reproducibility), [Importing-Data](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Importing-Data)

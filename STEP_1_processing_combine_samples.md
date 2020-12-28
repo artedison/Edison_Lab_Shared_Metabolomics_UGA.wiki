@@ -8,4 +8,4 @@ Known bugs: nan
 
 Typical next steps: [STEP_2_ridge_tracing](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/STEP_2_ridge_tracing)[STEP_2_ridge_tracing](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/STEP_2_ridge_tracing)
 
-Tags: CIVM-NMR, [HRMAS](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/HRMAS), [Ridge-Tracking](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Ridge-Tracking), [Importing-Data](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Importing-Data)
+Tags: [CIVM-NMR](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/CIVM-NMR), [HRMAS](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/HRMAS), [Ridge-Tracking](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Ridge-Tracking), [Importing-Data](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Importing-Data)

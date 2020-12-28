@@ -8,4 +8,4 @@ Known bugs: nan
 
 Typical next steps: [STEP_4_plotting](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/STEP_4_plotting)[STEP_4_plotting](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/STEP_4_plotting)
 
-Tags: CIVM-NMR, [HRMAS](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/HRMAS), [Ridge-Tracking](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Ridge-Tracking)
+Tags: [CIVM-NMR](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/CIVM-NMR), [HRMAS](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/HRMAS), [Ridge-Tracking](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Ridge-Tracking)
