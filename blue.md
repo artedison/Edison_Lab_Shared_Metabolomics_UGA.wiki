@@ -8,4 +8,4 @@ Known bugs: nan
 
 Typical next steps: nan
 
-Tags: deprecated_functions
+Tags: deprecated_functions, [External]()
