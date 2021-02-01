@@ -8,4 +8,4 @@ Typical next steps:
 
 Tags: [Utilities](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Utilities)
 
-References: https://www.mathworks.com/matlabcentral/fileexchange/4400-cell-array-to-csv-file-cell2csv-m?s_tid=prof_contriblnk
+References: [Sylvain Fiedler](https://www.mathworks.com/matlabcentral/fileexchange/4400-cell-array-to-csv-file-cell2csv-m?s_tid=prof_contriblnk)
