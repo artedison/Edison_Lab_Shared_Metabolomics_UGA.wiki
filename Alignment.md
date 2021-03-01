@@ -9,15 +9,19 @@ align to a reference spectrum, and include the following algorithms:
 [ICOSHIFT](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/icoshift), and
 PARCCOW (parallelized CCOW). 
 
+For 2D: [star_align2D](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/66c5e5ad8077ad49eabb36d83d9873c3f85584b0/metabolomics_toolbox/code/base_functions/star_align2D.m)
 
-[HCA-based (HATSPR-like) Methods](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/guide_align1D)
+[HCA-based ([HATS](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/HATS)-like) Methods](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/guide_align1D)
 group the spectra by HCA and align the most similar ones first, combining groups as the algorithm proceeds. 
 [PAFFT](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/PAFFT), 
 [RAFFT](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/RAFFT), 
 [ICOSHIFT](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/icoshift), and
 [CCOW](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/CCOW). 
 
-[Multi-Align Workflow (combined methods)](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/MultiAlign_workflow)
+For 2D: [HATS](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/HATS)
+
+
+[Multi-Align Workflow (combined methods)](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/MultiAlign_workflow), only for 1D
 
 Additional Refs: 
 
