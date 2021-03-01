@@ -6,6 +6,6 @@ Known bugs: NA
 
 Typical next steps: NA
 
-Tags: 2D
+Tags: [2D-Processing](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/2D-Processing)
 
 References:
