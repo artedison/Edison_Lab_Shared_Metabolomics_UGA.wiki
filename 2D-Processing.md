@@ -14,5 +14,7 @@ Convert to a matrix, unify the ppm vectors (interpolates data; this takes a whil
 Visualization (after conversion to matrix):
 [stackplot](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/stackplot)
 
-Ref: [basic 2D processing workflow from Steve Robinette] (https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/preprocess2d.m)
+2D Alignment: []()
+
+Ref: [basic 2D processing workflow from Steve Robinette](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/preprocess2d.m)
 
