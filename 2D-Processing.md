@@ -1,7 +1,4 @@
-[basic 2D processing workflow from Steve Robinette] (https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/preprocess2d.m)
-
-Contains the following functions:
-
+Getting 2D spectra into Matlab from pre-processed data files (usually from NMRPipe?), then running basic processing and visualization steps:
 
 [Load2D](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/Load2D)
 
@@ -16,3 +13,6 @@ Convert to a matrix, unify the ppm vectors (interpolates data; this takes a whil
 
 Visualization (after conversion to matrix):
 [stackplot](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/stackplot)
+
+Ref: [basic 2D processing workflow from Steve Robinette] (https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/preprocess2d.m)
+
