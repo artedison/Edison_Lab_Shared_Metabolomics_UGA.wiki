@@ -20,4 +20,5 @@ group the spectra by HCA and align the most similar ones first, combining groups
 [Multi-Align Workflow (combined methods)](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/wiki/MultiAlign_workflow)
 
 Additional Refs: 
- Vu, Trung Nghia, and Kris Laukens. “Getting Your Peaks in Line: A Review of Alignment Methods for NMR Spectral Data.” Metabolites 3, no. 2 (2013): 259–76. https://doi.org/10.3390/metabo3020259.
+
+Vu, Trung Nghia, and Kris Laukens. “Getting Your Peaks in Line: A Review of Alignment Methods for NMR Spectral Data.” Metabolites 3, no. 2 (2013): 259–76. https://doi.org/10.3390/metabo3020259.
