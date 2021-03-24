@@ -15,6 +15,9 @@ Bin data
 
 Read user guide [here](http://wiki.eigenvector.com/index.php?title=Main_Page)
 
+helpful [video](https://www.dropbox.com/sh/jqg6yqav7l1b6fx/AADMylmxWPZYD__Abrb-Elsea?dl=0)
+
+
 2. Start: 
 
 ```
