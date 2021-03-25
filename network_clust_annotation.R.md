@@ -1,8 +1,8 @@
-[network_clust_annotation.R](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/net_ana/scripts/network_clust_annotation.R.m)
+[network_clust_annotation.R](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/net_ana/scripts/network_clust_annotation.R)
 
 Description: script to match clusters with GISSMO and visualize.
 
-Graphical Representation: 
+Graphical Representation:
 
 Known bugs: nan
 

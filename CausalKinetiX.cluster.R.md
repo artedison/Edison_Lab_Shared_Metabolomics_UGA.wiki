@@ -1,8 +1,8 @@
-[CausalKinetiX.cluster.R](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/net_ana/scripts/CausalKinetiX.cluster.R.m)
+[CausalKinetiX.cluster.R](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/net_ana/scripts/CausalKinetiX.cluster.R)
 
 Description: script to construct network based on CausalKinetiX. The network will be analyzed and clustered in Cytoscape
 
-Graphical Representation: 
+Graphical Representation:
 
 Known bugs: nan
 

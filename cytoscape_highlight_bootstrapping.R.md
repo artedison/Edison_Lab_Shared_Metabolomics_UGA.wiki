@@ -1,8 +1,8 @@
-[cytoscape_highlight_bootstrapping.R](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/net_ana/scripts/cytoscape_highlight_bootstrapping.R.m)
+[cytoscape_highlight_bootstrapping.R](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/net_ana/scripts/cytoscape_highlight_bootstrapping.R)
 
 Description: script to highlight consistent edges based on bootstrapping results.
 
-Graphical Representation: 
+Graphical Representation:
 
 Known bugs: nan
 

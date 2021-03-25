@@ -1,8 +1,8 @@
-[CausalKinetiX.cluster.bootstrapping.network.construction.R](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/net_ana/scripts/CausalKinetiX.cluster.bootstrapping.network.construction.R.m)
+[CausalKinetiX.cluster.bootstrapping.network.construction.R](https://github.com/artedison/Edison_Lab_Shared_Metabolomics_UGA/blob/master/metabolomics_toolbox/code/net_ana/scripts/CausalKinetiX.cluster.bootstrapping.network.construction.R)
 
 Description: script to construct network and search clusters based on bootstraping samples
 
-Graphical Representation: 
+Graphical Representation:
 
 Known bugs: nan
 
